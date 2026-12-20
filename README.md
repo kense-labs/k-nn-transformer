@@ -1,6 +1,6 @@
 # k-nn-transformer
 
-K1712 · 序列变换模块 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1712 · 序列变换模块 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 完整单层 Transformer 序列变换块（残差层归一化 + 自注意力 + ReLU FFN），保持输入输出张量形状一致。
 
@@ -11,7 +11,7 @@ K1712 · 序列变换模块 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import nn_transformer;`：
 
 ```sh
-k add kense-labs/k-nn-transformer --version "^0.1.0"
+k add kense-labs/k-nn-transformer --version "^0.1.1"
 k lock
 k audit
 ```
