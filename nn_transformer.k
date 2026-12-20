@@ -2,7 +2,7 @@ namespace nn_transformer;
 
 import std;
 import math;
-import .internal.core;
+import .internal.nn_transformer_core;
 
 struct TransformerOut {
     ok:  bool    = false,
@@ -26,7 +26,7 @@ fn transform_sequence(x: const f64[:], seq: i64, dim: i64, ffn_scale: f64, eps: 
         return TransformerOut { ok: false, rc: 2, .. };
     }
     var xn: f64[16] = [0.0; 16];
-    for i in 0..seq { core::layernorm_row(x, i * dim, dim, eps, xn[..]); }
+    for i in 0..seq { nn_transformer_core::layernorm_row(x, i * dim, dim, eps, xn[..]); }
     let inv_s = 1.0 / sqrt(dim * 1.0);
     var h: f64[16] = [0.0; 16];
     for i in 0..seq {
