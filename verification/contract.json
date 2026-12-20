@@ -1,0 +1,8 @@
+{
+  "scope": "完整单层 Transformer 序列变换块（残差层归一化 + 自注意力 + ReLU FFN），保持输入输出张量形状一致。",
+  "domain": "序列长度、隐藏维数与层归一化正 eps 共 24 组状态。",
+  "mutant": [
+    "    if seq < 1 || seq > 4 || dim < 1 || dim > 4 || eps <= 0.0 {",
+    "    if seq < 1 || seq >= 4 || dim < 1 || dim > 4 || eps <= 0.0 {"
+  ]
+}
